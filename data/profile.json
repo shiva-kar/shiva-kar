@@ -9,7 +9,7 @@
    "desc": "A professional SaaS-level resume builder with real-time PDF preview, drag-and-drop sections, and multiple templates. Built with Next.js 14, TypeScript & Tailwind CSS.",
    "lang": "TypeScript",
    "stars": 20,
-   "forks": 10,
+   "forks": 11,
    "topics": [
     "resume-template",
     "typescript",
@@ -91,15 +91,6 @@
    "updated": "2026-11-06"
   },
   {
-   "name": "shiva-kar",
-   "desc": "",
-   "lang": "Python",
-   "stars": 0,
-   "forks": 0,
-   "topics": [],
-   "updated": "2026-11-24"
-  },
-  {
    "name": "shiva-kar.github.io",
    "desc": "Personal portfolio website for Shiva Kar \u2014 BCA student, C programmer, systems engineering enthusiast.",
    "lang": "JavaScript",
@@ -107,6 +98,15 @@
    "forks": 0,
    "topics": [],
    "updated": "2026-11-24"
+  },
+  {
+   "name": "shiva-kar",
+   "desc": "",
+   "lang": "Python",
+   "stars": 0,
+   "forks": 0,
+   "topics": [],
+   "updated": "2026-12-05"
   }
  ],
  "stars": 21,
@@ -124,53 +124,18 @@
    "pct": 12.5
   },
   {
-   "name": "Python",
+   "name": "JavaScript",
    "pct": 12.5
   },
   {
-   "name": "JavaScript",
+   "name": "Python",
    "pct": 12.5
   }
  ],
  "languages_basis": "repos",
  "calendar": {
-  "total": 1738,
+  "total": 1714,
   "days": [
-   {
-    "date": "2025-11-23",
-    "count": 6,
-    "level": 1
-   },
-   {
-    "date": "2025-11-24",
-    "count": 7,
-    "level": 1
-   },
-   {
-    "date": "2025-11-25",
-    "count": 1,
-    "level": 1
-   },
-   {
-    "date": "2025-11-26",
-    "count": 2,
-    "level": 1
-   },
-   {
-    "date": "2025-11-27",
-    "count": 4,
-    "level": 1
-   },
-   {
-    "date": "2025-11-28",
-    "count": 1,
-    "level": 1
-   },
-   {
-    "date": "2025-11-29",
-    "count": 4,
-    "level": 1
-   },
    {
     "date": "2025-11-30",
     "count": 9,
@@ -1968,13 +1933,68 @@
    },
    {
     "date": "2026-11-24",
-    "count": 19,
+    "count": 20,
     "level": 2
+   },
+   {
+    "date": "2026-11-25",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-11-26",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-11-27",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-11-28",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-11-29",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-11-30",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-12-01",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-12-02",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-12-03",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-12-04",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-12-05",
+    "count": 0,
+    "level": 0
    }
   ],
-  "current_streak": 2,
-  "longest_streak": 35,
-  "active_days": 301
+  "current_streak": 0,
+  "longest_streak": 33,
+  "active_days": 294
  },
  "merged": [
   {
@@ -2121,12 +2141,12 @@
   }
  ],
  "upstream_stars": {
-  "catppuccin/visual-studio": 112,
-  "godotengine/godot": 120657,
+  "catppuccin/visual-studio": 113,
+  "godotengine/godot": 121518,
   "wwwillgunnn/catppuccin-obsidian-colored-sidebar": 0,
-  "excalidraw/excalidraw": 136205
+  "excalidraw/excalidraw": 136930
  },
  "prs_total": 49,
  "issues_total": 24,
- "generated": "2026-11-24"
+ "generated": "2026-12-05"
 }
